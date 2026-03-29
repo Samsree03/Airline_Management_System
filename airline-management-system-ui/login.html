@@ -1,0 +1,131 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+      
+  </head>
+  <body>
+    <div class="b">    
+    <div class="logo"></div>
+    <br>
+    <br>
+    <h2> <center>EasyGO - AMS</center> </h2>
+    
+    <form id="loginform" onsubmit="return validateForm()">
+      <label ><b>UserID <span style="color:red;">*</span></b></label>
+      <br>
+      <input type= text class="box" id="userid"><i class="bx bxs-user"></i>
+      <br>
+      <br>
+      <label ><b>Password <span style="color:red;">*</span></b></label>
+      <br>
+      <input type="password" id="password"><i class='bx bxs-lock-alt'></i>
+      <br>
+      <br>
+      <button class="login" type="submit"><b>Login</b></button>
+      <br>
+      <h3>New User?<a href="javascript:void(0);" onclick="registering()" style="color: blue; text-decoration:none; cursor:pointer;"> Register Yourself </a></h3>
+
+
+
+
+     
+    </form>
+    
+     </div>
+     <script>
+        function validateForm() {
+            event.preventDefault();
+            var username = document.getElementById("userid").value;
+            var password = document.getElementById("password").value;
+
+            const id1= "12345";
+            const pass1="password1";
+
+            const id2= "67890";
+            const pass2="password2";
+            
+            const savedid=localStorage.getItem("Pid");
+	    const savedpass=localStorage.getItem("password");
+                
+            if (username === "") {
+                alert("Username must be filled out");
+                return false;
+            }
+
+            if (password === "") {
+                alert("Password must be filled out");
+                return false;
+            }
+            
+            if (!/^\d+$/.test(username)) {
+                alert("Enter a valid username.");
+                return false;
+            }
+            
+            if (username.length > 5) {
+                alert("User ID cannot exceed 5 digits.");
+                return false;
+            }
+            
+            if (password.length > 30){
+                alert("Password should not be more than 30 characters.");
+                return false;
+            }
+            
+            if (password.length < 6){
+                alert("Password should contain a minimum of 6 characters.");
+                return false;
+            }
+            
+            if ([id1, id2, savedid].includes(username)) {
+                if (username===id1){
+                    if (password===pass1){
+                        window.location.href="home.html";
+                        alert("Login Successful");
+                        return true;
+                    }
+                    else{
+                        alert("Password Incorrect")
+                        return false;
+                    }
+                }
+                
+                if (username==id2){
+                    if (password===pass2){
+                        alert("Login Successful");
+                        window.location.href="home.html";
+                        return true;
+                    }
+                    else{
+                        alert("Password Incorrect");
+                        return false;
+                    }
+                }
+                
+                if (username===savedid){
+                    if (password===savedpass){
+                        alert("Login Successful");
+                        window.location.href="home.html";
+                        return true;
+                    }
+                    else{
+                        alert("Password Incorrect");
+                        return false;
+                    }
+                }
+            }
+            
+            else{
+                alert("Both ID and password not valid");
+            }
+
+            return true;
+        }
+
+        function registering(){
+            window.location.href="register.html"
+        }
+    </script>
+  </body>
+</html>

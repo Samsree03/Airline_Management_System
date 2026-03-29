@@ -1,0 +1,126 @@
+
+input[type=text],input[type=number],input[type=date],input[type=email] {
+  width: 50%;
+  padding: 10px 12px;
+  margin: 5px 0;
+  font-size:14px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: solid 1px grey;
+
+}
+
+html,body{
+    body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-image:url("https://cos.h-cdn.co/assets/16/20/4000x2000/landscape-1463760296-gettyimages-126171246.jpg");
+background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    height:90%;
+    margin:0;
+    overflow:hidden;
+
+}
+
+
+.reg-box{
+  padding: 20px;
+}
+
+.registerbtn, .reset, .login {
+  background-color: #0047AB;
+  color: white;
+  padding: 16px 20px;
+  margin: 20px 0;
+  border: none;
+  cursor: pointer;
+  width: 40%;
+  border-radius: 10px;
+  opacity: 1;
+
+}
+
+.registerbtn:hover, .reset:hover {
+  background-color:#0047AB;
+  opacity: 0.7;
+}
+
+.registerbtn{
+margin-left:25px;
+}
+
+.reset{
+margin-right:25px;
+}
+
+
+.buttongrp{
+  display:flex;
+  justify-content: space-between;
+  gap: 2px;
+}
+
+.forms{
+  background-color: rgba(255,255,255,0.5);
+  width: 30%;
+  box-shadow: 0 0 20px 2px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 5px;
+  left:20%;
+  top:54%;
+  transform: translate(-50%,-50%);
+  border-radius: 40px;
+  height:auto;
+  margin:0;
+  position: fixed;
+  padding-top:10px;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-image: url("https://i.pinimg.com/736x/69/21/a3/6921a359c4189653059b32f5b08cff30.jpg");
+    background-size: 160%;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    position: absolute;
+    top: 3%;
+    left: 95%;
+    transform: translateX(-50%);
+    border: 2px solid black;
+    
+}
+
+
+
+.heading{
+    padding:25px 180px;
+    font-size: 25px;
+    left:20%;
+}
+
+#ack{
+  background-color: rgba(255,255,255,0.5);
+  width: 50%;
+  box-shadow: 0 0 20px 2px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 5px;
+  left:50%;
+  top:50%;
+  padding:20px;
+  transform: translate(-50%,-50%);
+  border-radius: 40px;
+  height:auto;
+  margin:0;
+  position: fixed;
+}
+
+#erroremail, #errordob, #errorcont{
+font-size:10px;
+font-weight: bold;
+}
+}
