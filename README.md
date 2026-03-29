@@ -78,9 +78,7 @@ Airline_Management_System/
 
 1.  Clone the repository:
 
-git clone
-https://github.com/`<your-username>`{=html}/`<repository-name>`{=html}.git
-cd airline-management-system-ui
+git clone using the HTTPS url
 
 2.  Open `login.html` directly in your browser.
 
